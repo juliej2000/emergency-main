@@ -13,10 +13,10 @@
   /* Global menu */
   --color-menu-bg: #283a2a;
   /* Links */
-  --color-link-bg: #78766e;
-  --color-link-hover: #fff;
+  --color-link-bg: #48634c;
+  --color-link-hover: #85a18a;
   --color-link-active: #99958f;
-  --border-radius-links: 1px;
+  --border-radius-links: 8px;
 
   /* Headlines (size)*/
   --font-h1-size: 1rem;
