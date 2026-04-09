@@ -30,3 +30,27 @@
   margin: 0 0 1.2rem 0;
   padding: 0;
 }
+
+.group {
+  display: grid;
+  gap: 0.5rem;
+}
+
+#comment {
+  display: grid;
+  gap: 2rem;
+}
+
+#by {
+  display: grid;
+  gap: 2rem;
+}
+#name {
+  display: grid;
+  gap: 2rem;
+}
+
+#phone {
+  display: grid;
+  gap: 2rem;
+}
