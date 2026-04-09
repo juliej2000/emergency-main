@@ -3,17 +3,17 @@
   --color-bg: #77291f;
 
   /* Header background color */
-  --color-head-bg: #283a2a;
+  --color-head-bg: #1f2820;
 
   /* Logotype */
-  --color-logotype-bg: #283a2a;
+  --color-logotype-bg: #1f2820;
   --color-text-logotype: #c1bfb8;
   --font-logotype-size: 1rem;
 
   /* Global menu */
-  --color-menu-bg: #283a2a;
+  --color-menu-bg: #1f2820;
   /* Links */
-  --color-link-bg: #48634c;
+  --color-link-bg: #566057;
   --color-link-hover: #85a18a;
   --color-link-active: #99958f;
   --border-radius-links: 8px;
