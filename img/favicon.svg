@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" id="Lag_2" data-name="Lag 2" viewBox="0 0 85.62 85.62" width="85.62" height="85.62"><metadata><rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:dc="http://purl.org/dc/elements/1.1/"><rdf:Description><dc:creator>RealFaviconGenerator</dc:creator><dc:source>https://realfavicongenerator.net</dc:source></rdf:Description></rdf:RDF></metadata><defs>
+    <style>
+      .cls-1 {
+        stroke-width: 9.57px;
+      }
+
+      .cls-1, .cls-2, .cls-3 {
+        fill: #8bc53f;
+        stroke-linejoin: round;
+      }
+
+      .cls-1, .cls-2, .cls-3, .cls-4 {
+        stroke-linecap: round;
+      }
+
+      .cls-1, .cls-3 {
+        stroke: #010101;
+      }
+
+      .cls-2 {
+        stroke: #000;
+        stroke-width: 15.62px;
+      }
+
+      .cls-3 {
+        stroke-width: 9px;
+      }
+
+      .cls-4 {
+        stroke: #1d1d1b;
+        stroke-miterlimit: 10;
+      }
+    </style>
+  </defs><g id="Lag_1-2" data-name="Lag 1">
+    <g id="Generativt_objekt" data-name="Generativt objekt">
+      <g>
+        <path class="cls-2" d="M62.38,71.55c-6.22,4.23-13.88,6.7-21.45,6.19-9.03-.6-17.51-4.73-23.67-11.37-9.27-9.99-11.98-23.72-6.99-36.34,3.48-8.81,10.49-15.88,19.25-19.58,10.08-4.25,22-3.34,31.35,2.44,17.38,10.73,22.38,33.47,10.32,50.05-2.45,3.37-5.37,6.27-8.81,8.61Z"></path>
+        <path class="cls-1" d="M36.53,61.92c-.07-.51.14-1.01.11-1.56-.25-4.49-3.15-8.32-7.44-9.77-.42-.14-.86-.03-1.22-.25"></path>
+        <path class="cls-3" d="M50.3,25.52c5.05,2.94,7.62,8.82,8.07,14.43.08.96.01,1.87,0,2.84-.03,2.55-.75,4.97-1.54,7.38-.46,1.38-.95,2.56-1.71,3.81-1.97,3.24-4.66,7.08-7.82,9.28-1.59,1.11-3.08,2.23-4.93,2.9-5.62-2.4-9.86-7.12-12.78-12.38-.64-1.15-1.18-2.19-1.6-3.43-.75-2.23-1.36-4.46-1.57-6.81-.07-.84-.23-1.61,0-2.46-.23-.48.02-.93,0-1.41.82-9.18,6.87-16.57,16.62-16.24,2.59.09,5.01.78,7.27,2.1Z"></path>
+        <ellipse class="cls-4" cx="37.06" cy="44.02" rx="1.76" ry="4.62"></ellipse>
+        <ellipse class="cls-4" cx="48.1" cy="44.14" rx="1.76" ry="4.62"></ellipse>
+      </g>
+    </g>
+  </g></svg>

@@ -71,3 +71,30 @@ footer ul {
     grid-column: 1 / -1;
   }
 }
+
+.gulebokse {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  padding: 0;
+  align-items: center;
+  padding-top: 2rem;
+}
+
+.danmarkskort {
+  height: 600px;
+  width: 600px;
+}
+.sikrezoner {
+  height: 150px;
+  width: 500px;
+}
+
+.beskyttesig {
+  height: 150px;
+  width: 500px;
+}
+.alien {
+  height: 150px;
+  width: 500px;
+}

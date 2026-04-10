@@ -12,6 +12,12 @@
   <link rel="stylesheet" href="css/cards.css">
   <link rel="icon" type="image/png" href="img/fav.png">
   <title>Emergency Site</title>
+  <link rel="icon" type="image/png" href="img/favicon-96x96.png" sizes="96x96" />
+  <link rel="icon" type="image/svg+xml" href="img/favicon.svg" />
+  <link rel="shortcut icon" href="img/" />
+  <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-title" content="D.A.I.K" />
+  <link rel="manifest" href="img/web-app-manifest-192x192.png" />
 </head>
 
 <body id="frontpage">
@@ -23,8 +29,9 @@
       <ul class="menu">
         <li><a class="menuItem" href="instruction.html">Aktive områder</a></li>
         <li><a class="menuItem" href="register.html">Registrer/Indberet</a></li>
+        <li><a class="menuItem" href="sikrezoner.html">Sikre zoner</a></li>
       </ul>
-      <button class="burger">
+      <button class=" burger">
         <span class="line"></span>
         <span class="line"></span>
         <span class="line"></span>
@@ -33,12 +40,16 @@
   </header>
 
   <main>
-    <img class="danmarkskort" src="img/Aktiv 11.svg">
+    <img id="aktiv11" class="danmarkskort" src="img/Aktiv 11.svg" alt="Danmarkskort">
+    <section class="gulebokse">
+      <div class="tooltip js-tooltip">
+        <img class="sikrezoner" src="img/Aktiv 3.svg">
+        <div class="tooltiptext">Her kan du se hvilke zoner/byer der er sikre for dig og dine kære.</div>
+      </div>
 
-    <img class="sikrezoner" src="img/Aktiv 3.svg">
-    <img class="beskyttesig" src="img/Aktiv 5.svg">
-    <img class="alien" src="img/Aktiv 6.svg">
-
+      <img class="beskyttesig" src="img/Aktiv 5.svg">
+      <img class="alien" src="img/Aktiv 6.svg">
+    </section>
   </main>
 
   <footer>
