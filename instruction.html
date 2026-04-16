@@ -19,10 +19,13 @@
   <header>
     <nav>
       <div id="logotype-wrapper" class="logo">
+        <a href="index.html">
+          <img src="img/favicon-96x96.png" alt="Logo" class="logo">
+        </a>
         <a href="index.html"> Danmarks Alien Informations Kanal </a>
       </div>
       <ul class="menu">
-        <li><a class="menuItem" href="instruction.html">Aktive områder</a></li>
+        <li><a class="menuItem" href="instruction.html">Dræb Alien</a></li>
         <li><a class="menuItem" href="register.html">Registrer/Indberet</a></li>
         <li><a class="menuItem" href="sikrezoner.html">Sikre zoner</a></li>
       </ul>
@@ -35,9 +38,34 @@
   </header>
 
   <main>
-    <h1>Aktive områder</h1>
-    <p>Her kan du se angrebs områder live:</p>
-    <section class="info-graphic"></section>
+    <h1>Sådan slår du en alien ihjel</h1>
+    <!-- popover -->
+    <article class="news_card">
+      <h3>Alien invasion overtager Danmark</h3>
+      <p>Få mere info for dit eget bedste.</p>
+      <button popovertarget="news_popover">Læs mere</button>
+
+      <!-- Nyheden -->
+      <div id="news_popover" popover>
+        <button popovertarget="news_popover">Luk</button>
+        <h4>Alien invasion sætter Danmark på pause:</h4>
+        <time class="newsDate">16. April 2025 Kl. 16:06</time>
+        <img class="ufobillede" src="img/ufo.svg" alt="ufobillede" />
+        <p>
+          Kaos er brugt ud i flere danske byer i dag, efter et uidentificeret fremmed objekt blev bekræftet nedstyrtet i
+          Helsingør af Statsministeren, er en række voldelige og makabre dødsfald hændt. Aliensne er meget aggressive,
+          og man opfordres at tage alle forbehold i nærheden af dem. På Danmarks Alien Informations Kanal, kan alle være
+          live opdateret 24/7.
+        </p>
+        ...
+      </div>
+    </article>
+    <p>Her er en guide, så du kan forsvare dig selv mod et alien angreb:</p>
+    <section class="info-graphic">
+      <img id="ufo" class="ufo" src="img/ufo.svg" alt="ufo">
+      <img id="sødalien" src="img/sødalien.svg" alt="sødalien">
+      <img id="alienmedhjelm" src="img/alienmedhjelm.svg" alt="alienmedhjelm">
+    </section>
     <section class="info-text">
       <h2>Overskrift</h2>
       <article>
@@ -70,6 +98,8 @@
       </ul>
     </nav>
   </footer>
+  <script src="js/main.js"></script>
+  <script src="js/burger.js"></script>
 </body>
 
 </html>

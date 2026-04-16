@@ -19,10 +19,13 @@
     <header>
         <nav>
             <div id="logotype-wrapper" class="logo">
+                <a href="index.html">
+                    <img src="img/favicon-96x96.png" alt="Logo" class="logo">
+                </a>
                 <a href="index.html"> Danmarks Alien Informations Kanal </a>
             </div>
             <ul class="menu">
-                <li><a class="menuItem" href="instruction.html">Aktive områder</a></li>
+                <li><a class="menuItem" href="instruction.html">Dræb Alien</a></li>
                 <li><a class="menuItem" href="register.html">Registrer/Indberet</a></li>
                 <li><a class="menuItem" href="sikrezoner.html">Sikre zoner</a></li>
             </ul>
@@ -35,16 +38,20 @@
     </header>
 
     <main>
-        <h1>Aktive områder</h1>
-        <p>Her kan du se angrebs områder live:</p>
-        <section class="info-graphic"></section>
+        <h1>Sikre Zoner/Aktive zoner</h1>
+        <p>Her er et overblik over sikre- og aktive zoner tæt på dig: </p>
+        <section class="info-graphic"><img id="verdenskortmedfarver" class="danmarkskortmedfarver"
+                src="img/verdenskortmedfarver.svg" alt="Danmarkskort med farver"> </section>
+
+
         <section class="info-text">
-            <h2>Overskrift</h2>
+            <h2>Hvad skal du holde øje med på kortet?</h2>
             <article>
-                <p class="placeholder">INFO-TEKST</p>
+                <p class="placeholder">Det betyder farverne på kortet.</p>
             </article>
-            <aside id="efficiency" class="info-box">INFO-BOX</aside>
-            <aside id="requirement" class="info-box">INFO-BOX</aside>
+            <aside id="efficiency" class="info-box">Grøn farve = Meget sikkert.</aside>
+            <aside id="requirement" class="info-box">Gul farve = Nogenlunde sikkert.</aside>
+            <aside id="rød" class="info-box">Rød farve = Ikke sikkert!</aside>
         </section>
     </main>
 
@@ -70,6 +77,8 @@
             </ul>
         </nav>
     </footer>
+    <script src="js/main.js"></script>
+    <script src="js/burger.js"></script>
 </body>
 
 </html>

@@ -19,10 +19,13 @@
   <header>
     <nav>
       <div id="logotype-wrapper" class="logo">
+        <a href="index.html">
+          <img src="img/favicon-96x96.png" alt="Logo" class="logo">
+        </a>
         <a href="index.html"> Danmarks Alien Informations Kanal </a>
       </div>
       <ul class="menu">
-        <li><a class="menuItem" href="instruction.html">Aktive områder</a></li>
+        <li><a class="menuItem" href="instruction.html">Dræb Alien</a></li>
         <li><a class="menuItem" href="register.html">Registrer/Indberet</a></li>
         <li><a class="menuItem" href="sikrezoner.html">Sikre zoner</a></li>
       </ul>
@@ -35,85 +38,105 @@
   </header>
 
   <main>
-    <h1>INDBERET</h1>
+    <h1>Registrer/Indberet</h1>
     <section id="form-section">
       <article id="form-info">
         <h2>Registrer/indberet</h2>
         <p>Her kan du registrerer eller indberette det du har brug for, eller har til rådighed, så du kan få hjælp eller
           hjælpe andre der har brug for det.</p>
       </article>
-      <form id="webform"></form>
+      <!-- <form id="webform"></form> -->
     </section>
     <section id="form-summary">
-      <h2>Summary</h2>
       <article>
-        <p class="placeholder">Opsummering</p>
+        <!-- <p class="placeholder">Opsummering</p> -->
       </article>
     </section>
-    CSS
-    HTML
-    Vis basis version
-    <form>
-      <h2>Hvor er du og hvilke redskaber har du til rådighed?</h2>
 
-      <label for="by">Hvor er du?</label>
-      <select id="by" name="by">
-        <option value="bynavn">--By--</option>
-        <option value="københavn">København</option>
-        <option value="aarhus">Århus</option>
-        <option value="odense">Odense</option>
-        <option value="aalborg">Aalborg</option>
-      </select>
+    <section id="register_form">
+      <form class="registerform" id="registerform">
+        <h2>Hvor er du? Skal du have eller har du brug for hjælp?</h2>
 
-      <label for="name">Navn</label>
-      <input id="name" type="text" name="name" />
+        <label for="by">Hvilken by er du i?</label>
+        <select id="by" name="by">
+          <option value="">--By--</option>
+          <option value="København">København</option>
+          <option value="Aarhus">Aarhus</option>
+          <option value="Odense">Odense</option>
+          <option value="Aalborg">Aalborg</option>
+        </select>
 
-      <label for="phone">Telefon</label>
-      <input id="phone" type="tel" name="phone" />
+        <label for="name">Navn</label>
+        <input id="name" type="text" name="name" />
 
-      <fieldset class="group">
-        <legend>Hjælp</legend>
+        <label for="phone">Telefon</label>
+        <input id="phone" type="tel" name="phone" />
 
-        <label for="needhelp">
-          <input type="radio" value="needhelp" name="help" id="needhelp" />
-          Har brug for hjælp
-        </label>
+        <label for="date">Dato du kan træffes.</label>
+        <input type="date" id="date" name="date">
 
-        <label for="needhelp">
-          <input type="radio" value="canhelp" name="help" id="canhelp" />
-          Kan hjælpe
-        </label>
+        <fieldset class="group">
+          <legend>Hjælp</legend>
 
-        <label for="needhelp">
-          <input type="radio" value="akutbrug" name="help" id="akutbrug" />
-          Akut brug for hjælp
-        </label>
-      </fieldset>
+          <label for="needhelp">
+            <input type="radio" value="Brug for hjælp" name="help" id="needhelp" />
+            Har brug for hjælp
+          </label>
 
-      <fieldset class="group">
-        <legend>Hvad jeg har til rådighed</legend>
+          <label for="canhelp">
+            <input type="radio" value="Kan hjælpe" name="help" id="canhelp" />
+            Kan hjælpe
+          </label>
 
-        <label for="water">
-          <input type="checkbox" value="water" name="ressources" id="water" />
-          Vand
-        </label>
+          <label for="akutbrug">
+            <input type="radio" value="Akut brug for hjælp" name="help" id="akutbrug" />
+            Akut brug for hjælp
+          </label>
+        </fieldset>
 
-        <label for="canfood">
-          <input type="checkbox" value="canfood" name="ressources" id="canfood" />
-          Dåsemad
-        </label>
+        <fieldset class="group">
+          <legend>Hvad jeg har til rådighed</legend>
 
-        <label for="firstaid">
-          <input type="checkbox" value="firstaid" name="ressources" id="firstaid" />
-          Første hjælps (kasse)
-        </label>
-      </fieldset>
+          <label for="water">
+            <input type="checkbox" value="Vand" name="ressources" id="water" />
+            Vand
+          </label>
 
-      <label for="comment">Kommentar</label>
-      <textarea id="comment" name="comment"></textarea>
+          <label for="canfood">
+            <input type="checkbox" value="Dåsemad" name="ressources" id="canfood" />
+            Dåsemad
+          </label>
 
-      <button>Registrer</button>
-    </form>
+          <label for="firstaid">
+            <input type="checkbox" value="Førstehjælps kasse" name="ressources" id="firstaid" />
+            Førstehjælps kasse
+          </label>
+        </fieldset>
+
+        <label for="comment">Skriv hvis der er mere vi skal vide:</label>
+        <textarea id="comment" name="comment"></textarea>
+
+        <button type="submit">Registrer</button>
+      </form>
+    </section>
+
+    <section id="form-summary">
+      <!-- <h2>Opsummering</h2> -->
+      <article>
+        <p class="placeholder">Bekræft venligst dine indtastninger</p>
+        <div id="output">
+          <p>Hvor er du?: <span id="output-by"></span></p>
+          <p>Dit navn: <span id="output-name"></span></p>
+          <p>Telefon nummer: <span id="output-phone"></span></p>
+          <p>Dato du kan træffes på: <span id="output-date"></span></p>
+          <p>Hvad du har brug for/kan give: <span id="output-help"></span></p>
+          <p>Ressourcer du har/kan give: <span id="output-ressources"></span></p>
+          <p>Din sætning: <span id="output-comment"></span></p>
+        </div>
+      </article>
+      <!-- </section> -->
+    </section>
+
   </main>
   <footer>
     <nav>
@@ -137,6 +160,8 @@
       </ul>
     </nav>
   </footer>
+  <script src="js/main.js"></script>
+  <script src="js/burger.js"></script>
 </body>
 
 </html>

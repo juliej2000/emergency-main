@@ -57,5 +57,132 @@
   --font-weight-light: 200;
 
   /* Infographics background colors*/
-  --color-info-bg: #676161;
+  --color-info-bg: #e9e95e;
+}
+
+/*Box effekt på guldbokse*/
+/*sikrezoner*/
+.tooltip {
+  position: relative;
+  display: inline-block;
+}
+
+.tooltip img {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.tooltiptext {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 0.75rem);
+  transform: translateX(-50%);
+  width: 220px;
+  padding: 0.75rem;
+  background: rgba(255, 255, 204, 0.95);
+  color: #000;
+  border-radius: 0.75rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  text-align: left;
+  visibility: hidden;
+  opacity: 0;
+  transition:
+    opacity 0.2s ease,
+    visibility 0.2s ease;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.tooltiptext.show {
+  visibility: visible;
+  opacity: 1;
+}
+
+/*beskytte sig*/
+.js2tooltips {
+  position: relative;
+  display: inline-block;
+}
+
+.js2tooltips img {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.js2-box {
+  position: relative;
+}
+
+.js2text {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 0.75rem);
+  transform: translateX(-50%);
+  width: 220px;
+  padding: 0.75rem;
+  background: rgba(255, 255, 204, 0.95);
+  color: #000;
+  border-radius: 0.75rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  text-align: left;
+  visibility: hidden;
+  opacity: 0;
+  transition:
+    opacity 0.2s ease,
+    visibility 0.2s ease;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.js2text.show {
+  visibility: visible;
+  opacity: 1;
+}
+
+/*alien*/
+
+.js3tooltips {
+  position: relative;
+  display: inline-block;
+}
+
+.js3tooltips img {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.js3-box {
+  position: relative;
+}
+
+.js3text {
+  position: absolute;
+  left: 50%;
+  bottom: calc(100% + 0.75rem);
+  transform: translateX(-50%);
+  width: 220px;
+  padding: 0.75rem;
+  background: rgba(255, 255, 204, 0.95);
+  color: #000;
+  border-radius: 0.75rem;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  text-align: left;
+  visibility: hidden;
+  opacity: 0;
+  transition:
+    opacity 0.2s ease,
+    visibility 0.2s ease;
+  pointer-events: none;
+  z-index: 10;
+}
+
+.js3text.show {
+  visibility: visible;
+  opacity: 1;
 }

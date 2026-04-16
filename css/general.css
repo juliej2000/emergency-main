@@ -130,41 +130,33 @@ footer a {
   transform: scale(1.05);
 }
 
-/*lavet med ai - for at teste teorier*/
-.tooltip {
-  position: relative;
-  display: inline-block;
+.beskyttesig:hover {
+  transform: scale(1.05);
 }
 
-.tooltip img {
-  transition:
-    transform 0.2s ease,
-    box-shadow 0.2s ease;
-  cursor: pointer;
+.alien:hover {
+  transform: scale(1.05);
 }
 
-.tooltiptext {
-  position: absolute;
-  left: 50%;
-  bottom: calc(100% + 0.75rem);
-  transform: translateX(-50%);
-  width: 220px;
-  padding: 0.75rem;
-  background: rgba(255, 255, 204, 0.95);
-  color: #000;
-  border-radius: 0.75rem;
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
-  text-align: left;
-  visibility: hidden;
+.registerform {
+  background-color: var(--color-info-bg);
+  padding: 1rem;
+  border-radius: 10px;
+}
+
+/* popover */
+
+[popover] {
+  transition: 0.3s;
   opacity: 0;
-  transition:
-    opacity 0.2s ease,
-    visibility 0.2s ease;
-  pointer-events: none;
-  z-index: 10;
 }
 
-.tooltiptext.show {
-  visibility: visible;
+[popover]:popover-open {
   opacity: 1;
+}
+
+@starting-style {
+  [popover]:popover-open {
+    opacity: 0;
+  }
 }

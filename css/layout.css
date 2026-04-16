@@ -98,3 +98,39 @@ footer ul {
   height: 150px;
   width: 500px;
 }
+
+.info-graphic {
+  height: 600px;
+  width: 700px;
+  /* align-items: center; */
+  padding: 1rem;
+}
+
+.info-graphic img {
+  height: 600px;
+  width: 600px;
+  /* align-items: center; */
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  padding: 0;
+}
+
+.alien1 {
+  height: 400px;
+  width: 200px;
+}
+
+.logo {
+  height: 50px;
+  width: 50px;
+  align-items: center;
+  padding-top: 3px;
+}
+
+.ufobillede {
+  height: 50px;
+  width: 50px;
+  margin-left: 1rem;
+}
